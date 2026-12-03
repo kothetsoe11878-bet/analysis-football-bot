@@ -138,8 +138,8 @@
 564758,2026-11-29T17:30:00Z,FINISHED,14,RC Celta de Vigo,Villarreal CF,1,2,AWAY_TEAM
 564764,2026-11-29T20:00:00Z,FINISHED,14,Real Sociedad de Fútbol,Sevilla FC,2,4,AWAY_TEAM
 564763,2026-11-30T20:00:00Z,FINISHED,14,RCD Espanyol de Barcelona,Getafe CF,0,0,DRAW
-564855,2026-12-02T18:00:00Z,TIMED,23,Real Sociedad de Fútbol,Real Madrid CF,,,
-564857,2026-12-02T20:30:00Z,TIMED,23,FC Barcelona,Club Atlético de Madrid,,,
+564855,2026-12-02T18:00:00Z,FINISHED,23,Real Sociedad de Fútbol,Real Madrid CF,0,4,AWAY_TEAM
+564857,2026-12-02T20:30:00Z,FINISHED,23,FC Barcelona,Club Atlético de Madrid,2,1,HOME_TEAM
 564770,2026-12-04T20:00:00Z,TIMED,15,Deportivo Alavés,RCD Espanyol de Barcelona,,,
 564772,2026-12-05T13:00:00Z,TIMED,15,Real Racing Club de Santander,RC Deportivo La Coruña,,,
 564777,2026-12-05T15:15:00Z,TIMED,15,Rayo Vallecano de Madrid,Levante UD,,,
